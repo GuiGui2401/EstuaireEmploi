@@ -4903,7 +4903,7 @@ class _ChatbotScreenState extends State<ChatbotScreen> {
         headers: {
           'Content-Type': 'application/json',
           'Authorization':
-              'Bearer xai-MCBUscskkF68TfbLJXxjR8cFqsocskABh3MccAtyLBaNn6Ddanth2mkMreAnLtqVAuiBJzkpkGhYf5lB',
+              '',
         },
         body: jsonEncode({
           'messages': [

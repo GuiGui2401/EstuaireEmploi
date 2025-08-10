@@ -14,3 +14,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+
+ajouter ceci à la ligne 4906 du main.dart :
+              'Bearer xai-MCBUscskkF68TfbLJXxjR8cFqsocskABh3MccAtyLBaNn6Ddanth2mkMreAnLtqVAuiBJzkpkGhYf5lB',
