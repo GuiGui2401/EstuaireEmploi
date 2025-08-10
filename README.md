@@ -16,4 +16,3 @@ For help getting started with Flutter development, view the
 samples, guidance on mobile development, and a full API reference.
 
 ajouter la clé aoi grok ceci à la ligne 4906 du main.dart :
-              'Bearer ',
